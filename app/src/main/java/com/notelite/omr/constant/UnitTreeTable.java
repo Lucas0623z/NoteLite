@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -53,6 +54,7 @@ import javax.swing.tree.TreePath;
  * hierarchy of Units, that contains ConstantSets, and a table to display and edit the
  * various Constants in each ConstantSet.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public class UnitTreeTable

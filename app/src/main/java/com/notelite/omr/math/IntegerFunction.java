@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -39,6 +40,7 @@ import java.util.List;
  * <p>
  * For any x value, between xMin+1 and xMax, a rough derivative is defined as value(x) - value(x-1)
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public class IntegerFunction

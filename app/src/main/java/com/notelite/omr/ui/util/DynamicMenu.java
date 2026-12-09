@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -35,6 +36,7 @@ import javax.swing.event.MenuListener;
  * Class <code>DynamicMenu</code> simplifies the definition of a menu, whose content needs
  * to be updated on-the-fly when the menu is being selected.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public abstract class DynamicMenu

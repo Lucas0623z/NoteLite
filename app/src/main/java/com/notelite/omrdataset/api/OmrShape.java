@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -42,6 +43,7 @@ import java.util.EnumSet;
  *      "https://w3c.github.io/smufl/latest/tables/index.html">https://w3c.github.io/smufl/latest/tables/index.html</a>
  * @see <a href=
  *      "https://github.com/w3c/smufl/blob/gh-pages/metadata/glyphnames.json">https://github.com/w3c/smufl/blob/gh-pages/metadata/glyphnames.json</a>
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public enum OmrShape

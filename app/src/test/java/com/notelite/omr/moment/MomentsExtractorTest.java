@@ -30,6 +30,7 @@ import javax.imageio.ImageIO;
 /**
  * Class <code>MomentsExtractorTest</code>
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 @Ignore

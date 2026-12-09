@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -43,7 +44,8 @@ import java.net.URI;
  * See its web site on http://www.centerkey.com/java/browser/
  *
  * @author Brenton Partridge
- * @author NoteLite Contributors (for delegation to BareBonesBrowserLaunch)
+ * @author Hervé Bitteur (for delegation to BareBonesBrowserLaunch)
+ * @author NoteLite Contributors
  */
 public class WebBrowser
 {

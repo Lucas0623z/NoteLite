@@ -1,5 +1,6 @@
 /*
- * Copyright © NoteLite 2026. All rights reserved.
+ * Copyright © Audiveris 2026. All rights reserved.
+ * Copyright © NoteLite 2026. Modified by NoteLite contributors.
  * This software is released under the GNU General Public License.
  * Goto http://kenai.com/projects/notelite to report bugs or suggestions.
  */
@@ -14,6 +15,7 @@ import java.nio.file.Paths;
 
 /**
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public class ExportPatternTest

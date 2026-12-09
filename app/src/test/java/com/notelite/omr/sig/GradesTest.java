@@ -9,6 +9,7 @@ import org.junit.Test;
 
 /**
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public class GradesTest

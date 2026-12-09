@@ -60,6 +60,7 @@ import javax.swing.plaf.basic.BasicButtonUI;
  * <p>
  * Contains a JLabel to show the text and a JButton to close the tab it belongs to.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public class ButtonTabComponent

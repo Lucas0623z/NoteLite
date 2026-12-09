@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -29,6 +30,7 @@ import java.util.Map;
  * Interface <code>AttachmentHolder</code> defines the handling of visual attachments than
  * can be displayed on user views.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public interface AttachmentHolder

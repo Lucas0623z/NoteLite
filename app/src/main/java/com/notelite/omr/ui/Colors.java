@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -27,6 +28,7 @@ import java.awt.Color;
  * Class <code>Colors</code> gathers in one place the various colors used by
  * NoteLite displays, in order to ensure consistency and compatibility.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public abstract class Colors

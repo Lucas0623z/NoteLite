@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -100,6 +101,7 @@ import static java.util.stream.Collectors.toList;
  * if they are detected as new barline members.
  * For the time being, manual barline insertion is a separate (but easy) task for the end-user.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public abstract class StaffEditor

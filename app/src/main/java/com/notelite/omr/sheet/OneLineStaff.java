@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -38,6 +39,7 @@ import javax.xml.bind.annotation.XmlRootElement;
  * Hence, its methods {@link #getFirstLine()} and {@link #getLastLine()} are redefined to return
  * "virtual" lines located 2 interlines above and below the real physical line.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 @XmlRootElement(name = "one-line-staff")

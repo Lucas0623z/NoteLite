@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -48,6 +49,7 @@ import java.awt.geom.Rectangle2D;
  * Note: on score, beams are painted using areas rather than symbols.
  * However, beam symbols (decorated and non-decorated) are still needed for user drag and drop.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public class BeamSymbol

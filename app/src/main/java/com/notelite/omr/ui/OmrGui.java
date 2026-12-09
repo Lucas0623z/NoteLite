@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -38,6 +39,7 @@ import javax.swing.JFrame;
  * This is an abstract class rather than a true interface, because it must derive from SAF
  * SingleFrameApplication.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public abstract class OmrGui
