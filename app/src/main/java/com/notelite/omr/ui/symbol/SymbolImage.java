@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -28,6 +29,7 @@ import java.awt.image.BufferedImage;
  * Class <code>SymbolImage</code> is a {@link BufferedImage} with the ability to define a
  * reference point, specified as a translation from the area center.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public class SymbolImage

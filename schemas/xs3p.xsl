@@ -3,7 +3,8 @@
     This xs3p.xsl file was copied from Karim Ratib's version of xs3p project,
     it is available at https://github.com/infojunkie/xs3p
 
-    It has been modified by NoteLite Contributors for NoteLite documentation:
+    It has been modified by Hervé Bitteur for Audiveris documentation,
+    and then reused by NoteLite Contributors for NoteLite documentation:
     - Documentation popups can be replaced by inline sections.
         See 'xmlDocWidth' param
     - Intermediate elements can be avoided to allow direct navigation to relevant type.

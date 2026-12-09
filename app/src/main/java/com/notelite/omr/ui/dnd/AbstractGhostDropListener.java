@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -34,7 +35,8 @@ import javax.swing.JComponent;
  * GhostDropListener} interface.
  *
  * @param <A> The type of action carried by the drop
- * @author NoteLite Contributors (from Romain Guy's demo)
+ * @author Hervé Bitteur (from Romain Guy's demo)
+ * @author NoteLite Contributors
  */
 public abstract class AbstractGhostDropListener<A>
         implements GhostDropListener<A>

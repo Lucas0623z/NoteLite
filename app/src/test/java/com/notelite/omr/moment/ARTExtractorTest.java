@@ -13,6 +13,7 @@ import org.junit.*;
 /**
  * Unit test for (Basic) ARTExtractor.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public class ARTExtractorTest

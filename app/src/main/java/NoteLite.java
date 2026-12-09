@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -24,6 +25,7 @@
  * Class <code>NoteLite</code> is simply a convenient entry point to OMR, which
  * delegates the call to {@link com.notelite.omr.Main#main}.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public final class NoteLite

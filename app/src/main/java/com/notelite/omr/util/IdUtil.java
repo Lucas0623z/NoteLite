@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -31,6 +32,7 @@ import java.util.Comparator;
  * string (zero, one or several letters) followed by digits.
  * Examples of such IDs are: G123, I45, O-678, PRF-101, 2345
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public abstract class IdUtil

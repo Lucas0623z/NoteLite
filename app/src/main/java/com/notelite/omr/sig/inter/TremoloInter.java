@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -74,6 +75,7 @@ import javax.xml.bind.annotation.XmlRootElement;
  * These tremolo signs are of "single" type, linked to a single stem or a single stemless head,
  * as opposed to "double" type located between two stems.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 @XmlRootElement(name = "tremolo")

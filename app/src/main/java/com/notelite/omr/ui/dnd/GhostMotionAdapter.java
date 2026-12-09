@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -31,7 +32,8 @@ import java.awt.event.MouseMotionAdapter;
  * Class <code>GhostMotionAdapter</code> is a special MouseMotion adapter meant for dragging
  * the ghost image.
  *
- * @author NoteLite Contributors (from Romain Guy's demo)
+ * @author Hervé Bitteur (from Romain Guy's demo)
+ * @author NoteLite Contributors
  */
 public class GhostMotionAdapter
         extends MouseMotionAdapter

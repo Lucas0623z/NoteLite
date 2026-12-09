@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -76,6 +77,7 @@ import javax.swing.event.ChangeListener;
  * registers itself as an observer of the Zoom instance, to be notified when the zoom ratio is
  * modified.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public class RubberPanel

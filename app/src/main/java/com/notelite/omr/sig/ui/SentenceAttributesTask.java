@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2025. All rights reserved.
+//  Copyright © Audiveris 2025. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -27,6 +28,7 @@ import com.notelite.omr.sig.inter.SentenceInter;
  * Class <code>SentenceAttributesTask</code> handles the font attributes update
  * of a whole sentence.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public class SentenceAttributesTask

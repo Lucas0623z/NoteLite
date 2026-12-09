@@ -13,7 +13,8 @@ import ij.process.ByteProcessor;
  *
  * @author Code by Xavier Philippeau <br>
  *         Kernels by Verwer, Borgefors and Thiel
- * @author NoteLite Contributors for interface and type-specific implementations
+ * @author Hervé Bitteur for interface and type-specific implementations
+ * @author NoteLite Contributors
  */
 public interface ChamferDistance
 {

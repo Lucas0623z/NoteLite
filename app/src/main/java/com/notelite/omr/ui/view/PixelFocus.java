@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -31,6 +32,7 @@ import java.awt.Rectangle;
  * Pixel information is used to focus the user display on the given point or rectangle, and to
  * notify this information to registered observers.
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public interface PixelFocus

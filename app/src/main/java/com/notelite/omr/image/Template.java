@@ -5,7 +5,8 @@
 //------------------------------------------------------------------------------------------------//
 // <editor-fold defaultstate="collapsed" desc="hdr">
 //
-//  Copyright © NoteLite 2026. All rights reserved.
+//  Copyright © Audiveris 2026. All rights reserved.
+//  Copyright © NoteLite 2026. Modified by NoteLite contributors.
 //
 //  This program is free software: you can redistribute it and/or modify it under the terms of the
 //  GNU Affero General Public License as published by the Free Software Foundation, either version
@@ -71,6 +72,7 @@ import java.util.Map.Entry;
  * <p>
  * <img alt="Template diagram" src="doc-files/Template.png">
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public class Template

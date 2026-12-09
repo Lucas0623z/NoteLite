@@ -18,6 +18,7 @@ import javax.swing.event.EventListenerList;
 /**
  * DOCUMENT ME!
  *
+ * @author Hervé Bitteur
  * @author NoteLite Contributors
  */
 public class AbstractCellEditor
